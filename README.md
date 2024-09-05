@@ -9,7 +9,7 @@ Le TP est à réaliser individuellement.
 ## Technologies requises
 
 Vous allez avoir besoin des technologies suivantes :
-- [Android Studio](https://developer.android.com/studio "Android Studio") ainsi que la [JDK 20+](https://www.oracle.com/fr/java/technologies/downloads "JDK")
+- [Android Studio](https://developer.android.com/studio "Android Studio")
 - [NodeJS LTS](https://nodejs.org/fr "NodeJS")
 
 ## Travail à réaliser
@@ -22,11 +22,11 @@ Le but de cette application est de créer un gestionnaire de tâches à réalise
 
 L'application doit comprendre les fonctionnalités suivantes :
 
-- [ ] Visualiser les TAR en cours et finalisées
-- [ ] Supprimer l'ensemble des TAR
-- [ ] Ajouter une TAR. Les TAR doivent persister.
-- [ ] Possibilité de passser le statut d'une TAR `complétée` au statut `en cours` (et inversement)
-- [ ] Possibilité de balayer (swipe) les TAR dans les listes pour les supprimer.
+- Visualiser les TAR en cours et finalisées
+- Supprimer l'ensemble des TAR
+- Ajouter une TAR. Les TAR doivent persister.
+- Possibilité de passser le statut d'une TAR `complétée` au statut `en cours` (et inversement)
+- Possibilité de balayer (swipe) les TAR dans les listes pour les supprimer.
 
 Il est bien sûr autorisé de donner du style à l'application. De plus, il est imposé d'utiliser `Expo.SecureStore` pour la persistance des données.
 
