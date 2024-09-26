@@ -9,8 +9,15 @@ Le TP est à réaliser individuellement.
 ## Technologies requises
 
 Vous allez avoir besoin des technologies suivantes :
-- [Android Studio](https://developer.android.com/studio "Android Studio")
+- [Android Studio](https://developer.android.com/studio "Android Studio") et la JDK.
 - [NodeJS LTS](https://nodejs.org/fr "NodeJS")
+
+
+Une fois Android installé, vous devez ajouter la SDK au Path :
+```bash
+export ANDROID_HOME=~/Android/Sdk
+export PATH=$PATH:$ANDROID_HOME/tools:$ANDROID_HOME/tools/bin:$ANDROID_HOME/platform-tools
+```
 
 ## Travail à réaliser
 
