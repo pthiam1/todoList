@@ -41,7 +41,7 @@ Il est bien sûr autorisé de donner du style à l'application. De plus, il est 
 
 ## Informations
 
-Le projet a été créé l'aide de la commande suivante :
+Le projet doit être créé à l'aide de la commande suivante :
 
 ```shell
 npx create-expo-app -t expo-template-blank-typescript
