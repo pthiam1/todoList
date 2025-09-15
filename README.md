@@ -35,6 +35,8 @@ L'application doit comprendre les fonctionnalités suivantes :
 - Possibilité de passser le statut d'une TAR `complétée` au statut `en cours` (et inversement)
 - Possibilité de balayer (swipe) les TAR dans les listes pour les supprimer.
 
+Vous devez utiliser la bibliothèque [react-navigation](https://reactnative.dev/docs/navigation) pour naviguer entre vos écrans.
+
 Il est bien sûr autorisé de donner du style à l'application. De plus, il est imposé d'utiliser `Expo.SecureStore` pour la persistance des données.
 
 ## Informations
