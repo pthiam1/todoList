@@ -13,7 +13,7 @@ Vous allez avoir besoin des technologies suivantes :
 - [NodeJS LTS](https://nodejs.org/fr "NodeJS")
 
 
-Une fois Android installé, vous devez ajouter la SDK au Path :
+Une fois Android installé, vous devez ajouter la SDK au Path (MacOS et distributions Linux) :
 ```bash
 export ANDROID_HOME=~/Android/Sdk
 export PATH=$PATH:$ANDROID_HOME/tools:$ANDROID_HOME/tools/bin:$ANDROID_HOME/platform-tools
@@ -48,5 +48,5 @@ npx create-expo-app -t expo-template-blank-typescript
 Il est possible de lancer l'application dans un émulateur Android et/ou iOS :
 
 ```shell
-npx expo run:android  # npx expo run:ios
+npx expo start
 ```
