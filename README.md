@@ -52,3 +52,7 @@ Il est possible de lancer l'application dans un émulateur Android et/ou iOS :
 ```shell
 npx expo start
 ```
+
+## statut du projet
+> Le projet du TP est terminé et fonctionel néanmoins, il est possible d'ajouter des fonctionnalités supplémentaires.
+![App screen](../todo-list/todoApp/assets/sortieAPP1.jpeg "App screen")
